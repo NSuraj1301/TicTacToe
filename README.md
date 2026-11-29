@@ -1,0 +1,1 @@
+This project is a simple, interactive Tic-Tac-Toe game built using HTML, CSS, and JavaScript. It allows two players to take turns placing “O” and “X” on a 3×3 grid. The game automatically checks for winning patterns and announces the winner, with options to reset or start a new game.
